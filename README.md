@@ -35,6 +35,3 @@
 ## 📚 학습 기록
 - 직접 수행: Ubuntu 취약점 진단·조치(21개 항목), Snort 탐지 룰 작성, Ubuntu·Rocky 서버 구축
 - 조사·정리: 사이버위기대응 체계, SLA, BMT, CC 평가 기준, 백업 정책, ISAC
-
-## 📫 연락처
-- Email: tiger970428@naver.com
