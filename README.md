@@ -1,16 +1,40 @@
-## Hi there 👋
+# 안녕하세요, 최종욱입니다 👋
 
-<!--
-**codeuk17/codeuk17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**점검하고, 분석하고, 개선을 보고하는 사람**
+정보보호공학을 전공하고 육군 정보통신장교로 6년간 근무한 뒤, 보안 컨설팅을 목표로 다시 공부하고 있습니다.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 관심 분야
+- 관리보안 컨설팅 (ISMS-P, ISO 27001)
+- 서버 취약점 진단 (KISA 주요정보통신기반시설 기준)
+- 클라우드 보안
+- 보안 관제
+
+## 👤 이력
+| 구분 | 내용 |
+|---|---|
+| 학력 | 상명대학교 정보보호공학과 졸업 (2016.03 ~ 2020.02) |
+| 경력 | 육군 정보통신장교, 대위 전역 (2020.03 ~ 2026.06)<br>· 부대 핵심 게이트웨이 24시간 망 관제 운영<br>· 사단 정보체계 중간 관리자, 7개 부대 통합 훈련 조율<br>· 인사·군수 분야 점검 대비·수검·조치·보고 총괄 |
+| 교육 | kt cloud TECH UP 사이버보안 과정 (2026.09 ~ 2027.04 수료 예정) |
+| 자격 | 네트워크관리사 필기 합격 · 정보보안기사 취득 준비 중 |
+
+## 🛠 기술
+- Linux (Ubuntu · Rocky) 서버 실습 경험
+- SSH · 계정 보안 설정 및 취약점 진단 (KISA 기준)
+- 망 관제 및 장애 1차 조치
+- Git (기초)
+
+## 📂 프로젝트
+### SecureOps — 서버 보안 진단 자동화 플랫폼 (kt cloud 과정 팀 프로젝트, 2026.11 ~ 12)
+- 팀 5명, **B 파트(SSH·계정 진단) 담당**
+- KISA 가이드를 근거로 진단 기준을 세우고 팀 승인을 거쳐 확정
+- 판정 기준을 코드와 분리된 정책 파일로 관리, 결과를 양호·취약·확인 필요·오류로 구분
+- 진단 기준과 판정 원리를 설계하고, 코드는 AI 도구를 활용해 작성한 뒤 리뷰·검증
+
+## 📚 학습 기록
+- 직접 수행: Ubuntu 취약점 진단·조치(21개 항목), Snort 탐지 룰 작성, Ubuntu·Rocky 서버 구축
+- 조사·정리: 사이버위기대응 체계, SLA, BMT, CC 평가 기준, 백업 정책, ISAC
+
+## 📫 연락처
+- Email: tiger970428@naver.com
