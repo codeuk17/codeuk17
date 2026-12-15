@@ -35,3 +35,4 @@
 - 직접 수행: Ubuntu 취약점 진단·조치(21개 항목), Snort 탐지 룰 작성, Ubuntu·Rocky 서버 구축
 - 조사·정리: 사이버위기대응 체계, SLA, BMT, CC 평가 기준, 백업 정책, ISAC
 - 🔗 코드: [secureops-ssh-account-check](https://github.com/codeuk17/secureops-ssh-account-check)
+- [보안 학습 노트](https://github.com/codeuk17/security-study-notes) — 관리보안·진단 과제 보고서 12편 (조사·정리 + 직접 실습)
